@@ -457,6 +457,29 @@ section[id] {
   place-items: center;
   border-radius: 1.65rem;
   background: linear-gradient(160deg, var(--navy-700), var(--navy-900));
+  isolation: isolate;
+}
+
+.portrait-frame::after {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  content: "";
+  pointer-events: none;
+}
+
+.portrait-backdrop {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: blur(24px) brightness(0.5) saturate(0.85);
+  object-fit: cover;
+  opacity: 0.85;
+  transform: scale(1.18);
 }
 
 .portrait-fallback {
@@ -479,8 +502,8 @@ section[id] {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center top;
+  object-fit: contain;
+  object-position: center;
 }
 
 .portrait-caption {
