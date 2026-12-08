@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="favicon-gradient" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a9e2ff"/>
+      <stop offset="1" stop-color="#2ea9f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#06182f"/>
+  <rect x="5" y="5" width="54" height="54" rx="13" fill="none" stroke="url(#favicon-gradient)" stroke-opacity=".45" stroke-width="1.5"/>
+  <text x="32" y="45" fill="url(#favicon-gradient)" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle">E</text>
+</svg>
